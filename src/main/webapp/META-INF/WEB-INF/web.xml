@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+  <display-name>scoremanager</display-name>
+
+  <!-- ===================== -->
+  <!-- Front Controller -->
+  <!-- ===================== -->
+  <servlet>
+    <servlet-name>FrontController</servlet-name>
+    <servlet-class>tool.FrontController</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>FrontController</servlet-name>
+    <url-pattern>/FrontController</url-pattern>
+  </servlet-mapping>
+
+  <!-- ===================== -->
+  <!-- Login -->
+  <!-- ===================== -->
+  <servlet>
+    <servlet-name>LoginAction</servlet-name>
+    <servlet-class>scoremanager.main.LoginAction</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>LoginAction</servlet-name>
+    <url-pattern>/LoginAction</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>LoginExecuteAction</servlet-name>
+    <servlet-class>scoremanager.main.LoginExecuteAction</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>LoginExecuteAction</servlet-name>
+    <url-pattern>/LoginExecuteAction</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>LogoutAction</servlet-name>
+    <servlet-class>scoremanager.main.LogoutAction</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>LogoutAction</servlet-name>
+    <url-pattern>/LogoutAction</url-pattern>
+  </servlet-mapping>
+
+  <!-- ===================== -->
+  <!-- Student -->
+  <!-- ===================== -->
+  <servlet>
+    <servlet-name>StudentListAction</servlet-name>
+    <servlet-class>scoremanager.main.StudentListAction</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>StudentListAction</servlet-name>
+    <url-pattern>/StudentListAction</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>StudentCreateAction</servlet-name>
+    <servlet-class>scoremanager.main.StudentCreateAction</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>StudentCreateAction</servlet-name>
+    <url-pattern>/StudentCreateAction</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>StudentCreateExecuteAction</servlet-name>
+    <servlet-class>scoremanager.main.StudentCreateExecuteAction</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>StudentCreateExecuteAction</servlet-name>
+    <url-pattern>/StudentCreateExecuteAction</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>StudentUpdateAction</servlet-name>
+    <servlet-class>scoremanager.main.StudentUpdateAction</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>StudentUpdateAction</servlet-name>
+    <url-pattern>/StudentUpdateAction</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>StudentUpdateExecuteAction</servlet-name>
+    <servlet-class>scoremanager.main.StudentUpdateExecuteAction</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>StudentUpdateExecuteAction</servlet-name>
+    <url-pattern>/StudentUpdateExecuteAction</url-pattern>
+  </servlet-mapping>
+
+  <!-- ===================== -->
+  <!-- Subject -->
+  <!-- ===================== -->
+  <servlet>
+    <servlet-name>SubjectListAction</servlet-name>
+    <servlet-class>scoremanager.main.SubjectListAction</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SubjectListAction</servlet-name>
+    <url-pattern>/SubjectListAction</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>SubjectCreateAction</servlet-name>
+    <servlet-class>scoremanager.main.SubjectCreateAction</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SubjectCreateAction</servlet-name>
+    <url-pattern>/SubjectCreateAction</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>SubjectCreateExecuteAction</servlet-name>
+    <servlet-class>scoremanager.main.SubjectCreateExecuteAction</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SubjectCreateExecuteAction</servlet-name>
+    <url-pattern>/SubjectCreateExecuteAction</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>SubjectUpdateAction</servlet-name>
+    <servlet-class>scoremanager.main.SubjectUpdateAction</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SubjectUpdateAction</servlet-name>
+    <url-pattern>/SubjectUpdateAction</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>SubjectUpdateExecuteAction</servlet-name>
+    <servlet-class>scoremanager.main.SubjectUpdateExecuteAction</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SubjectUpdateExecuteAction</servlet-name>
+    <url-pattern>/SubjectUpdateExecuteAction</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>SubjectDeleteAction</servlet-name>
+    <servlet-class>scoremanager.main.SubjectDeleteAction</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SubjectDeleteAction</servlet-name>
+    <url-pattern>/SubjectDeleteAction</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>SubjectDeleteExecuteAction</servlet-name>
+    <servlet-class>scoremanager.main.SubjectDeleteExecuteAction</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SubjectDeleteExecuteAction</servlet-name>
+    <url-pattern>/SubjectDeleteExecuteAction</url-pattern>
+  </servlet-mapping>
+
+  <!-- ===================== -->
+  <!-- Test -->
+  <!-- ===================== -->
+  <servlet>
+    <servlet-name>TestListAction</servlet-name>
+    <servlet-class>scoremanager.main.TestListAction</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>TestListAction</servlet-name>
+    <url-pattern>/TestListAction</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>TestListStudentExecuteAction</servlet-name>
+    <servlet-class>scoremanager.main.TestListStudentExecuteAction</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>TestListStudentExecuteAction</servlet-name>
+    <url-pattern>/TestListStudentExecuteAction</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>TestListSubjectExecuteAction</servlet-name>
+    <servlet-class>scoremanager.main.TestListSubjectExecuteAction</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>TestListSubjectExecuteAction</servlet-name>
+    <url-pattern>/TestListSubjectExecuteAction</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>TestRegistAction</servlet-name>
+    <servlet-class>scoremanager.main.TestRegistAction</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>TestRegistAction</servlet-name>
+    <url-pattern>/TestRegistAction</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>TestRegistExecuteAction</servlet-name>
+    <servlet-class>scoremanager.main.TestRegistExecuteAction</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>TestRegistExecuteAction</servlet-name>
+    <url-pattern>/TestRegistExecuteAction</url-pattern>
+  </servlet-mapping>
+
+  <!-- ===================== -->
+  <!-- Filter（修正済み） -->
+  <!-- ===================== -->
+  <filter>
+    <filter-name>EncodingFilter</filter-name>
+    <filter-class>tool.EncodingFilter</filter-class>
+  </filter>
+
+  <filter-mapping>
+    <filter-name>EncodingFilter</filter-name>
+    <url-pattern>/*</url-pattern>
+  </filter-mapping>
+
+  <!-- ===================== -->
+  <!-- Welcome File -->
+  <!-- ===================== -->
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+    <welcome-file>index.jsp</welcome-file>
+    <welcome-file>default.jsp</welcome-file>
+  </welcome-file-list>
+
+</web-app>
