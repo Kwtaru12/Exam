@@ -30,11 +30,9 @@ public class SubjectListAction extends Action {
         SubjectDAO dao = new SubjectDAO();
         List<Subject> subjects;
 
-        // 検索あり
         if (subjectName != null && !subjectName.trim().isEmpty()) {
             subjects = dao.search(subjectName);
         }
-        // 初期表示：全件
         else {
             subjects = dao.findAll();
         }

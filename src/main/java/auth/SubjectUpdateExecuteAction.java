@@ -25,6 +25,7 @@ public class SubjectUpdateExecuteAction extends Action {
         Subject subject = new Subject();
         subject.setCd(cd);
         subject.setName(name);
+        subject.setSchool_cd(school_cd);
 
         SubjectDAO dao = new SubjectDAO();
         boolean result = dao.update(subject);

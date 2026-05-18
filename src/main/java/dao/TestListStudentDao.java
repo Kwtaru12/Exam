@@ -1,40 +1,34 @@
 package dao;
 
-import jakarta.servlet.ServletException;
-import jakarta.servlet.annotation.WebServlet;
-import jakarta.servlet.http.HttpServlet;
-import jakarta.servlet.http.HttpServletRequest;
-import jakarta.servlet.http.HttpServletResponse;
-import java.io.IOException;
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.util.ArrayList;
+import java.util.List;
 
-/**
- * Servlet implementation class TestListStudentDao
- */
-public class TestListStudentDao extends HttpServlet {
-	private static final long serialVersionUID = 1L;
-       
-    /**
-     * @see HttpServlet#HttpServlet()
-     */
-    public TestListStudentDao() {
-        super();
-        // TODO Auto-generated constructor stub
+import bean.Student;
+public class TestListStudentDao extends DAO {
+    public List<Student> filter(String classNum) {
+        List<Student> list = new ArrayList<>();
+        try {
+            Connection con = getConnection();
+            PreparedStatement st = con.prepareStatement(
+                "SELECT no, name FROM student WHERE class_num = ?"
+            );
+            st.setString(1, classNum);
+            ResultSet rs = st.executeQuery();
+            while(rs.next()) {
+                Student student = new Student();
+                student.setNo(rs.getString("no"));
+                student.setName(rs.getString("name"));
+                list.add(student);
+            }
+            rs.close();
+            st.close();
+            con.close();
+        } catch(Exception e) {
+            e.printStackTrace();
+        }
+        return list;
     }
-
-	/**
-	 * @see HttpServlet#doGet(HttpServletRequest request, HttpServletResponse response)
-	 */
-	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
-		// TODO Auto-generated method stub
-		response.getWriter().append("Served at: ").append(request.getContextPath());
-	}
-
-	/**
-	 * @see HttpServlet#doPost(HttpServletRequest request, HttpServletResponse response)
-	 */
-	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
-		// TODO Auto-generated method stub
-		doGet(request, response);
-	}
-
 }

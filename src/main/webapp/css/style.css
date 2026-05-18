@@ -1,115 +1,606 @@
-body {
-  margin: 0;
-  font-family: sans-serif;
-  background: #f5f5f5;
+@charset "UTF-8";
+body{
+    margin:0;
+    font-family:sans-serif;
+    background:#f5f5f5;
+}
+
+/* 全体 */
+.main{
+    flex:1;
+    padding:20px;
+    background:white;
+    box-sizing:border-box;
+}
+
+/* 見出し */
+.section-title{
+    font-size:28px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+/* 検索エリア */
+.search-box{
+    border:1px solid #ccc;
+    background:#fafafa;
+    padding:20px;
+    display:flex;
+    align-items:flex-end;
+    gap:20px;
+}
+
+/* 項目 */
+.form-group{
+    display:flex;
+    flex-direction:column;
+}
+
+/* ラベル */
+label{
+    font-size:14px;
+    margin-bottom:5px;
+}
+
+/* select */
+select{
+    width:140px;
+    height:40px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    padding:5px;
+}
+
+/* 検索ボタン */
+.search-btn{
+    height:40px;
+    width:70px;
+    background:#666;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* エラー */
+.error{
+    color:red;
+    margin-top:10px;
+}
+
+/* 成績エリア */
+.score-area{
+    margin-top:30px;
+}
+
+/* テーブル */
+.score-table{
+    border-collapse:collapse;
+    width:100%;
+}
+
+.score-table th,
+.score-table td{
+    border:1px solid #ccc;
+    padding:10px;
+    text-align:center;
+}
+
+.score-table th{
+    background:#eeeeee;
+}
+
+/* 点数入力 */
+.score-input{
+    width:80px;
+    height:30px;
+    text-align:center;
+}
+
+/* 登録ボタン */
+.register-btn{
+    margin-top:20px;
+    padding:10px 20px;
+    background:#4CAF50;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+/* =========================
+   学生管理画面
+========================= */
+
+/* タイトル */
+.page-title {
+
+    background: #eeeeee;
+
+    padding: 10px 20px;
+
+    font-size: 32px;
+
+    font-weight: bold;
+
+    margin-bottom: 20px;
+}
+
+/* 検索ボックス */
+.search-box {
+
+    background: #f8f8f8;
+
+    border: 1px solid #ddd;
+
+    padding: 20px;
+
+    margin-bottom: 20px;
+}
+
+/* 上部 */
+.search-top {
+
+    text-align: right;
+
+    margin-bottom: 10px;
+}
+
+/* 新規登録 */
+.create-link {
+
+    color: #0066ff;
+
+    text-decoration: underline;
+
+    font-size: 14px;
+}
+
+/* 検索フォーム */
+.search-form {
+
+    display: flex;
+
+    align-items: flex-end;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+/* 項目 */
+.form-group {
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+/* ラベル */
+.form-group label {
+
+    font-size: 14px;
+
+    margin-bottom: 5px;
+}
+
+/* select */
+.form-group select {
+
+    width: 220px;
+
+    height: 40px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    padding: 5px;
+}
+
+/* 在学中 */
+.check-group {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 5px;
+
+    margin-bottom: 8px;
+}
+
+/* ボタン */
+.search-btn {
+
+    height: 40px;
+
+    width: 80px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    background: #666;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+/* 件数 */
+.result-count {
+
+    margin-bottom: 10px;
+
+    font-size: 14px;
+}
+
+/* テーブル */
+.student-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background: white;
 }
 
 /* ヘッダー */
-.header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 10px 20px;
-  background: #e6f0ff;
-  border-bottom: 1px solid #ccc;
+.student-table th {
+
+    background: #eeeeee;
+
+    padding: 12px;
+
+    border-bottom: 1px solid #ccc;
+
+    text-align: center;
 }
 
-/* 中央配置 */
+/* データ */
+.student-table td {
+
+    padding: 12px;
+
+    border-bottom: 1px solid #ddd;
+
+    text-align: center;
+}
+
+/* 変更リンク */
+.student-table a {
+
+    color: #0066ff;
+
+    text-decoration: underline;
+}
+
+/* hover */
+.student-table a:hover {
+
+    opacity: 0.7;
+}
+/* =========================
+   学生登録画面
+========================= */
+
+/* タイトル */
+.page-title {
+
+    background: #eeeeee;
+
+    padding: 10px 20px;
+
+    font-size: 32px;
+
+    font-weight: bold;
+
+    margin-bottom: 25px;
+}
+
+/* フォーム全体 */
+.student-form {
+
+    width: 100%;
+}
+
+/* 入力グループ */
+.form-group {
+
+    display: flex;
+
+    flex-direction: column;
+
+    margin-bottom: 20px;
+}
+
+/* ラベル */
+.form-group label {
+
+    font-size: 14px;
+
+    margin-bottom: 8px;
+
+    font-weight: bold;
+}
+
+/* input */
+.form-group input {
+
+    width: 100%;
+
+    height: 42px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    padding: 0 10px;
+
+    box-sizing: border-box;
+
+    font-size: 14px;
+}
+
+/* select */
+.form-group select {
+
+    width: 100%;
+
+    height: 42px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    padding: 0 10px;
+
+    box-sizing: border-box;
+
+    font-size: 14px;
+
+    background: white;
+}
+
+/* placeholder */
+.form-group input::placeholder {
+
+    color: #999;
+}
+
+/* ボタン */
+.submit-btn {
+
+    padding: 10px 20px;
+
+    background: #666;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    margin-top: 10px;
+}
+
+/* hover */
+.submit-btn:hover {
+
+    opacity: 0.8;
+}
+
+/* 戻る */
+.back-link {
+
+    display: inline-block;
+
+    margin-top: 15px;
+
+    color: #0066ff;
+
+    text-decoration: underline;
+}
+
+/* hover */
+.back-link:hover {
+
+    opacity: 0.7;
+}
+/* =========================
+   ログイン画面
+========================= */
+
+/* 全体中央 */
 .login-container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 75vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 40px 0;
 }
 
 /* ログイン枠 */
 .login-box {
-  width: 650px;
-  background: white;
-  border: 1px solid #ddd;
+
+    width: 400px;
+
+    background: white;
+
+    border: 1px solid #ddd;
 }
 
-/* タイトル帯 */
+/* タイトル */
 .login-title {
-  text-align: center;
-  font-weight: bold;
-  padding: 10px;
-  background: #eeeeee;
-  border-bottom: 1px solid #ddd;
+
+    background: #eeeeee;
+
+    text-align: center;
+
+    font-size: 32px;
+
+    font-weight: bold;
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid #ddd;
 }
 
 /* 中身 */
 .login-body {
-  padding: 20px;
+
+    padding: 25px;
 }
 
-/* 入力欄 */
-.login-body input[type="text"],
-.login-body input[type="password"] {
-  width: 100%;
-  padding: 12px ;
-  margin-top: 5px;
-  margin-bottom: 15px;
-  border: 1px solid #ccc;
-  background: #eef3fb;
-  box-sizing: border-box;
+/* 入力グループ */
+.form-group {
+
+    display: flex;
+
+    flex-direction: column;
+
+    margin-bottom: 15px;
 }
 
-/* チェック */
+/* ラベル */
+.form-group label {
+
+    font-size: 13px;
+
+    color: #666;
+
+    margin-bottom: 5px;
+}
+
+/* input */
+.form-group input {
+
+    width: 100%;
+
+    height: 42px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    background: #eef3fb;
+
+    padding: 0 12px;
+
+    box-sizing: border-box;
+
+    font-size: 15px;
+}
+
+/* パスワード表示 */
 .login-option {
-  font-size: 12px;
-  margin-bottom: 15px;
-  text-align: center;
+
+    text-align: center;
+
+    margin: 15px 0;
+
+    font-size: 13px;
 }
 
-/* ボタン */
+/* ログインボタン */
 .login-btn {
-  width: 30%;
-  padding: 10px;
-  background: #0d6efd;
-  color: white;
-  border: none;
-  cursor: pointer;
-  display: block;
-  margin:0 auto;
+
+    width: 120px;
+
+    height: 42px;
+
+    background: #0d6efd;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    display: block;
+
+    margin: 0 auto;
+
+    font-size: 15px;
 }
 
+/* hover */
 .login-btn:hover {
-  background: #0b5ed7;
+
+    opacity: 0.8;
 }
 
 /* エラー */
 .error {
-  color: red;
-  font-size: 12px;
-  margin-top: 10px;
+
+    color: red;
+
+    text-align: center;
+
+    margin-top: 15px;
+
+    font-size: 13px;
+}
+/* =========================
+   ヘッダー
+========================= */
+
+.header {
+
+    width: 1000px;
+
+    height: 80px;
+
+    margin: 20px auto;
+
+    background: #eaf3ff;
+
+    border: 1px solid #dcdcdc;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 35px;
+
+    box-sizing: border-box;
 }
 
-/* フッター */
-.footer {
-  width: 100%;
-  text-align: center;
-  padding: 10px 0;
-  background: #e5e5e5;
-  border-top: 1px solid #ccc;
-  font-size: 12px;
-  color: #333;
-}
-.logout-title {
-  text-align: center;
-  font-weight: bold;
-  padding: 10px;
-  background: #eeeeee;
-  border-bottom: 1px solid #ddd;
-}
-table {
-    border-collapse: collapse;
-    border: none;
+/* タイトル */
+.header h1 {
+
+    margin: 0;
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+    color: #222;
 }
 
-th, td {
-    border: none !important;
+/* 右側 */
+.user-area {
+
+    font-size: 14px;
 }
-table, th, td {
-    border: none !important;
+
+/* ログアウト */
+.user-area a {
+
+    margin-left: 10px;
+
+    color: #0066ff;
+
+    text-decoration: underline;
 }

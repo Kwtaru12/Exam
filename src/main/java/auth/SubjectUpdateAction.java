@@ -25,7 +25,6 @@ public class SubjectUpdateAction extends Action {
         SubjectDAO dao = new SubjectDAO();
         Subject subject = dao.get(cd);
 
-        // ❗ 他校データ防止
         if (subject == null ||
             !subject.getSchool_cd().equals(teacher.getSchool_cd())) {
             response.sendRedirect("SubjectList.action");

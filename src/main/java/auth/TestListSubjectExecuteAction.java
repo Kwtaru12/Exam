@@ -1,0 +1,144 @@
+package auth;
+
+import java.util.List;
+
+import bean.Test;
+import dao.TestDAO;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+import tool.Action;
+
+public class TestListSubjectExecuteAction extends Action {
+
+    @Override
+    public void execute(
+            HttpServletRequest request,
+            HttpServletResponse response
+    ) throws Exception {
+
+        // =========================
+        // パラメータ取得
+        // =========================
+        String entYearStr =
+                request.getParameter("ent_year");
+        String classNum =
+                request.getParameter("class_num");
+        String subjectCd =
+                request.getParameter("subject_cd");
+        String noStr =
+                request.getParameter("no");
+        // =========================
+        // 未入力チェック
+        // =========================
+        if (isEmpty(entYearStr)
+                || isEmpty(classNum)
+                || isEmpty(subjectCd)
+                || isEmpty(noStr)) {
+
+            request.setAttribute(
+                    "error",
+                    "条件を入力してください"
+            );
+
+            request.getRequestDispatcher(
+                    "test_list.jsp")
+                    .forward(request, response);
+
+            return;
+        }
+
+        int entYear;
+        int no;
+
+        try {
+
+            entYear =
+                    Integer.parseInt(entYearStr);
+
+            no =
+                    Integer.parseInt(noStr);
+
+        } catch (NumberFormatException e) {
+
+            request.setAttribute(
+                    "error",
+                    "入力値が不正です"
+            );
+
+            request.getRequestDispatcher(
+                    "test_list.jsp")
+                    .forward(request, response);
+
+            return;
+        }
+
+        // =========================
+        // 成績検索
+        // =========================
+        TestDAO dao = new TestDAO();
+
+        List<Test> list =
+                dao.filter(
+                        entYear,
+                        classNum,
+                        subjectCd,
+                        no
+                );
+
+        // =========================
+        // データなし
+        // =========================
+        if (list == null || list.isEmpty()) {
+
+            request.setAttribute(
+                    "error",
+                    "成績情報が存在しませんでした"
+            );
+
+            request.getRequestDispatcher(
+                    "test_list.jsp")
+                    .forward(request, response);
+
+            return;
+        }
+
+        // =========================
+        // JSPへ渡す
+        // =========================
+        request.setAttribute(
+                "testList",
+                list
+        );
+
+        request.setAttribute(
+                "ent_year",
+                entYear
+        );
+
+        request.setAttribute(
+                "class_num",
+                classNum
+        );
+
+        request.setAttribute(
+                "subject_cd",
+                subjectCd
+        );
+
+        request.setAttribute(
+                "no",
+                no
+        );
+
+        request.getRequestDispatcher(
+                "test_list_subject.jsp")
+                .forward(request, response);
+    }
+
+    // 空チェック
+    private boolean isEmpty(String str) {
+
+        return str == null
+                || str.trim().isEmpty();
+    }
+}

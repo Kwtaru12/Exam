@@ -17,13 +17,11 @@ public class StudentCreateAction extends Action {
 		Teacher teacher = (Teacher)session.getAttribute("teacher");//セッションのteacherを取り出すため
 		ClassNumDAO classnumDAO = new ClassNumDAO();//classnumテーブルアクセスのため
 
-		//dao実行の結果、↑クラス番号取得
+		
 		List<String> classnum = classnumDAO.filter(teacher.getSchool_cd());
 
-		// リクエストにデータをセット
 		request.setAttribute("classnum", classnum);
 		
-		//フォワード
 		request.getRequestDispatcher("student_create.jsp").forward(request, response);
 	}
 

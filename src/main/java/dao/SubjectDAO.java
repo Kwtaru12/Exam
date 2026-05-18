@@ -10,9 +10,6 @@ import bean.Subject;
 
 public class SubjectDAO extends DAO {
 
-    // =========================
-    // 全件取得
-    // =========================
     public List<Subject> findAll() throws Exception {
 
         Connection con = getConnection();
@@ -39,9 +36,6 @@ public class SubjectDAO extends DAO {
         return list;
     }
 
-    // =========================
-    // 検索（名前のみ）
-    // =========================
     public List<Subject> search(String name) throws Exception {
 
         Connection con = getConnection();
@@ -70,9 +64,6 @@ public class SubjectDAO extends DAO {
         return list;
     }
 
-    // =========================
-    // 1件取得
-    // =========================
     public Subject get(String cd) throws Exception {
 
         Connection con = getConnection();
@@ -100,9 +91,7 @@ public class SubjectDAO extends DAO {
         return subject;
     }
 
-    // =========================
-    // 登録
-    // =========================
+
     public boolean insert(Subject subject) throws Exception {
 
         Connection con = getConnection();
@@ -123,9 +112,6 @@ public class SubjectDAO extends DAO {
         return count > 0;
     }
 
-    // =========================
-    // 更新
-    // =========================
     public boolean update(Subject subject) throws Exception {
 
         Connection con = getConnection();
@@ -146,9 +132,6 @@ public class SubjectDAO extends DAO {
         return count > 0;
     }
 
-    // =========================
-    // 削除
-    // =========================
     public boolean delete(String cd) throws Exception {
 
         Connection con = getConnection();

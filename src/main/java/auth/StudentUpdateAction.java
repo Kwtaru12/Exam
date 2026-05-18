@@ -27,7 +27,7 @@ public class StudentUpdateAction extends Action {
 		student = studentdao.get(no);
 		// ログインユーザーの学校コードをもとにクラス番号の一覧を取得
 		List<String> class_num_set = classnumdao.filter(teacher.getSchool_cd());
-
+		
 		int ent_year = student.getEntYear();//入学年度の取得
 		String name = student.getName();//氏名の取得
 		String class_num = student.getClassNum();//クラス番号の取得
