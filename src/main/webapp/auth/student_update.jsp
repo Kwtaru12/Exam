@@ -20,9 +20,7 @@
 
 <style>
 
-/* =========================
-   body
-========================= */
+
 body{
 
     margin:0;
@@ -32,9 +30,6 @@ body{
     background:#f5f5f5;
 }
 
-/* =========================
-   ヘッダー
-========================= */
 .header{
 
     height:80px;
@@ -66,17 +61,12 @@ body{
     font-size:14px;
 }
 
-/* =========================
-   全体
-========================= */
+
 .container{
 
     display:flex;
 }
 
-/* =========================
-   サイドバー
-========================= */
 .sidebar{
 
     width:220px;
@@ -115,9 +105,7 @@ body{
     font-size:14px;
 }
 
-/* =========================
-   メイン
-========================= */
+
 .main{
 
     flex:1;
@@ -125,7 +113,7 @@ body{
     padding:20px 30px;
 }
 
-/* タイトル */
+
 .page-title{
 
     background:#eeeeee;
@@ -139,7 +127,7 @@ body{
     margin-bottom:20px;
 }
 
-/* フォーム */
+
 .student-form{
 
     width:100%;
@@ -147,7 +135,7 @@ body{
     max-width:700px;
 }
 
-/* グループ */
+
 .form-group{
 
     display:flex;
@@ -157,7 +145,7 @@ body{
     margin-bottom:20px;
 }
 
-/* ラベル */
+
 .form-group label{
 
     font-size:15px;
@@ -165,7 +153,7 @@ body{
     margin-bottom:8px;
 }
 
-/* input */
+
 .form-group input{
 
     height:45px;
@@ -181,13 +169,13 @@ body{
     box-sizing:border-box;
 }
 
-/* readonly */
+
 .readonly-input{
 
     background:#f0f0f0;
 }
 
-/* select */
+
 .form-group select{
 
     height:45px;
@@ -203,7 +191,7 @@ body{
     background:white;
 }
 
-/* checkbox */
+
 .check-area{
 
     display:flex;
@@ -215,7 +203,7 @@ body{
     margin-bottom:20px;
 }
 
-/* ボタン */
+
 .submit-btn{
 
     padding:10px 25px;
@@ -233,13 +221,13 @@ body{
     cursor:pointer;
 }
 
-/* hover */
+
 .submit-btn:hover{
 
     opacity:0.8;
 }
 
-/* 戻る */
+
 .back-link{
 
     display:inline-block;

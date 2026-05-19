@@ -16,9 +16,7 @@ public class TestListSubjectExecuteAction extends Action {
             HttpServletResponse response
     ) throws Exception {
 
-        // =========================
-        // パラメータ取得
-        // =========================
+
         String entYearStr =
                 request.getParameter("ent_year");
         String classNum =
@@ -27,9 +25,7 @@ public class TestListSubjectExecuteAction extends Action {
                 request.getParameter("subject_cd");
         String noStr =
                 request.getParameter("no");
-        // =========================
-        // 未入力チェック
-        // =========================
+
         if (isEmpty(entYearStr)
                 || isEmpty(classNum)
                 || isEmpty(subjectCd)
@@ -72,9 +68,7 @@ public class TestListSubjectExecuteAction extends Action {
             return;
         }
 
-        // =========================
-        // 成績検索
-        // =========================
+
         TestDAO dao = new TestDAO();
 
         List<Test> list =
@@ -85,9 +79,7 @@ public class TestListSubjectExecuteAction extends Action {
                         no
                 );
 
-        // =========================
-        // データなし
-        // =========================
+
         if (list == null || list.isEmpty()) {
 
             request.setAttribute(
@@ -102,9 +94,7 @@ public class TestListSubjectExecuteAction extends Action {
             return;
         }
 
-        // =========================
-        // JSPへ渡す
-        // =========================
+ 
         request.setAttribute(
                 "testList",
                 list
@@ -135,7 +125,7 @@ public class TestListSubjectExecuteAction extends Action {
                 .forward(request, response);
     }
 
-    // 空チェック
+
     private boolean isEmpty(String str) {
 
         return str == null

@@ -18,9 +18,7 @@ body{
     background:#f5f5f5;
 }
 
-/* =========================
-   ヘッダー
-========================= */
+
 
 .header{
     height:90px;
@@ -47,18 +45,14 @@ body{
     margin-left:10px;
 }
 
-/* =========================
-   全体
-========================= */
+
 
 .container{
     display:flex;
     min-height:calc(100vh - 150px);
 }
 
-/* =========================
-   サイドバー
-========================= */
+
 
 .sidebar{
     width:250px;
@@ -90,9 +84,7 @@ body{
     margin:10px 0;
 }
 
-/* =========================
-   メイン
-========================= */
+
 
 .main{
     flex:1;
@@ -100,7 +92,7 @@ body{
     box-sizing:border-box;
 }
 
-/* タイトル */
+
 
 .page-title{
     background:#eeeeee;
@@ -110,16 +102,13 @@ body{
     margin-bottom:40px;
 }
 
-/* =========================
-   カードエリア
-========================= */
+
 
 .card-area{
     display:flex;
     gap:25px;
 }
 
-/* カード */
 
 .card{
     width:260px;
@@ -132,7 +121,7 @@ body{
     box-shadow:0 3px 8px rgba(0,0,0,0.15);
 }
 
-/* 色 */
+
 
 .student-card{
     background:#e7c5c5;
@@ -146,7 +135,7 @@ body{
     background:#ccc9ea;
 }
 
-/* リンク */
+
 
 .card a{
     color:#3366ff;
@@ -154,16 +143,14 @@ body{
     margin:8px 0;
 }
 
-/* 成績管理タイトル */
+
 
 .card-title{
     font-size:26px;
     margin-bottom:10px;
 }
 
-/* =========================
-   フッター
-========================= */
+
 
 .footer{
     height:80px;
@@ -183,7 +170,7 @@ body{
 
 <body>
 
-<!-- ヘッダー -->
+
 <div class="header">
 
     <div class="system-title">
@@ -203,10 +190,9 @@ body{
 
 </div>
 
-<!-- 全体 -->
+
 <div class="container">
 
-    <!-- サイドバー -->
     <div class="sidebar">
 
         <a href="#"
@@ -250,17 +236,16 @@ body{
 
     </div>
 
-    <!-- メイン -->
+ 
     <div class="main">
 
         <div class="page-title">
             メニュー
         </div>
 
-        <!-- カード -->
         <div class="card-area">
 
-            <!-- 学生管理 -->
+
             <div class="card student-card">
 
                 <a href="StudentList.action">
@@ -269,7 +254,6 @@ body{
 
             </div>
 
-            <!-- 成績管理 -->
             <div class="card score-card">
 
                 <div class="card-title">
@@ -286,7 +270,6 @@ body{
 
             </div>
 
-            <!-- 科目管理 -->
             <div class="card subject-card">
 
                 <a href="SubjectList.action">
@@ -301,7 +284,6 @@ body{
 
 </div>
 
-<!-- フッター -->
 <div class="footer">
 
     <div>

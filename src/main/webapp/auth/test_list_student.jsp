@@ -9,7 +9,7 @@
 <meta charset="UTF-8">
 
 <title>成績一覧（学生）</title>
-
+<!-- css -->
 <style>
 
 body{
@@ -18,19 +18,19 @@ body{
     background:#f5f5f5;
 }
 
-/* 全体 */
+
 .container{
     display:flex;
     min-height:calc(100vh - 80px);
 }
 
-/* メイン */
+
 .main{
     flex:1;
     padding:20px 30px;
     box-sizing:border-box;
 }
-/* タイトル */
+
 .page-title{
     font-size:32px;
     font-weight:bold;
@@ -39,7 +39,7 @@ body{
     margin-bottom:15px;
 }
 
-/* 検索エリア */
+
 .search-area{
     background:white;
     border:1px solid #dddddd;
@@ -47,40 +47,32 @@ body{
     margin-bottom:20px;
 }
 
-/* 横並び */
 .form-row{
     display:flex;
     align-items:center;
     margin-bottom:15px;
 }
 
-/* 左タイトル */
 .left-title{
     width:100px;
     color:#555555;
     font-size:14px;
 }
-
-/* 入力エリア */
 .search-box{
     display:flex;
     align-items:flex-end;
     gap:15px;
 }
 
-/* フォーム */
 .form-group{
     display:flex;
     flex-direction:column;
 }
-
-/* ラベル */
 .form-group label{
     font-size:13px;
     margin-bottom:5px;
 }
 
-/* セレクト */
 select{
     width:120px;
     height:35px;
@@ -89,12 +81,11 @@ select{
     padding-left:5px;
 }
 
-/* 科目 */
 .subject-select{
     width:190px;
 }
 
-/* テキスト */
+
 input[type="text"]{
     width:180px;
     height:35px;
@@ -103,7 +94,7 @@ input[type="text"]{
     padding-left:10px;
 }
 
-/* ボタン */
+
 .search-btn{
     height:35px;
     padding:0 18px;
@@ -114,32 +105,29 @@ input[type="text"]{
     cursor:pointer;
 }
 
-/* 線 */
 .line{
     border-top:1px solid #dddddd;
     margin:15px 0;
 }
 
-/* エラー */
+
 .error{
     color:red;
     margin-bottom:15px;
 }
 
-/* 学生情報 */
+
 .student-info{
     margin-bottom:10px;
     font-size:15px;
 }
 
-/* テーブル */
 .score-table{
     width:100%;
     border-collapse:collapse;
     background:white;
 }
 
-/* セル */
 .score-table th,
 .score-table td{
     border-bottom:1px solid #dddddd;
@@ -148,7 +136,7 @@ input[type="text"]{
     font-size:14px;
 }
 
-/* 見出し */
+
 .score-table th{
     background:#f3f3f3;
 }
@@ -159,25 +147,25 @@ input[type="text"]{
 
 <body>
 
-<!-- ヘッダー -->
+
 <jsp:include page="header.jsp" />
 
 <div class="container">
 
-    <!-- サイドバー -->
+    
     <jsp:include page="sidebar.jsp" />
 
     <div class="main">
 
-    <!-- タイトル -->
+   
     <div class="page-title">
         成績参照
     </div>
 
-    <!-- 検索エリア -->
+    
     <div class="search-area">
 
-        <!-- 科目検索 -->
+        
         <form action="TestList.action"
               method="post">
 
@@ -189,7 +177,7 @@ input[type="text"]{
 
                 <div class="search-box">
 
-                    <!-- 入学年度 -->
+                    
                     <div class="form-group">
 
                         <label>
@@ -220,7 +208,7 @@ input[type="text"]{
 
                     </div>
 
-                    <!-- クラス -->
+                   
                     <div class="form-group">
 
                         <label>
@@ -251,7 +239,7 @@ input[type="text"]{
 
                     </div>
 
-                    <!-- 科目 -->
+                  
                     <div class="form-group">
 
                         <label>
@@ -293,10 +281,10 @@ input[type="text"]{
 
         </form>
 
-        <!-- 線 -->
+       
         <div class="line"></div>
 
-        <!-- 学生検索 -->
+       
         <form action="TestList.action"
               method="post">
 
@@ -337,15 +325,11 @@ input[type="text"]{
 
     </div>
 
-    <!-- エラー -->
     <div class="error">
         ${error}
     </div>
-
-    <!-- 検索結果 -->
     <c:if test="${not empty testList}">
 
-        <!-- 学生情報 -->
         <div class="student-info">
 
             氏名：
@@ -354,7 +338,7 @@ input[type="text"]{
 
         </div>
 
-        <!-- 一覧 -->
+        
         <table class="score-table">
 
             <tr>

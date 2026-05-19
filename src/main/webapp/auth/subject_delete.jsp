@@ -19,9 +19,7 @@
 
 <style>
 
-/* =========================
-   body
-========================= */
+
 body{
 
     margin:0;
@@ -31,9 +29,7 @@ body{
     background:#f5f5f5;
 }
 
-/* =========================
-   全体
-========================= */
+
 .container{
 
     display:flex;
@@ -41,9 +37,7 @@ body{
     min-height:calc(100vh - 80px);
 }
 
-/* =========================
-   メイン
-========================= */
+
 .main{
 
     flex:1;
@@ -53,9 +47,7 @@ body{
     box-sizing:border-box;
 }
 
-/* =========================
-   タイトル
-========================= */
+
 .page-title{
 
     background:#eeeeee;
@@ -69,9 +61,7 @@ body{
     margin-bottom:30px;
 }
 
-/* =========================
-   メッセージ
-========================= */
+
 .delete-message{
 
     font-size:18px;
@@ -79,9 +69,7 @@ body{
     margin-bottom:30px;
 }
 
-/* =========================
-   削除ボタン
-========================= */
+
 .delete-btn{
 
     padding:10px 25px;
@@ -99,15 +87,13 @@ body{
     cursor:pointer;
 }
 
-/* hover */
+
 .delete-btn:hover{
 
     opacity:0.8;
 }
 
-/* =========================
-   戻る
-========================= */
+
 .back-link{
 
     display:inline-block;
@@ -125,33 +111,29 @@ body{
 
 <body>
 
-<!-- ヘッダー -->
+
 <jsp:include page="header.jsp" />
 
-<!-- 全体 -->
+
 <div class="container">
 
-    <!-- サイドバー -->
+  
     <jsp:include page="sidebar.jsp" />
 
-    <!-- メイン -->
     <div class="main">
 
-        <!-- タイトル -->
         <div class="page-title">
 
             科目情報削除
 
         </div>
 
-        <!-- メッセージ -->
         <div class="delete-message">
 
             「${subject.name}(${subject.cd})」を削除してもよろしいですか？
 
         </div>
 
-        <!-- 削除フォーム -->
         <form action="SubjectDeleteExecute.action"
               method="post">
 
@@ -168,7 +150,6 @@ body{
 
         </form>
 
-        <!-- 戻る -->
         <a href="SubjectList.action"
            class="back-link">
 

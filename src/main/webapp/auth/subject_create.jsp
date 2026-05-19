@@ -19,18 +19,14 @@ body{
     background:#f5f5f5;
 }
 
-/* =========================
-   全体
-========================= */
+
 
 .container{
     display:flex;
     min-height:calc(100vh - 80px);
 }
 
-/* =========================
-   メイン
-========================= */
+
 
 .main{
     flex:1;
@@ -38,9 +34,7 @@ body{
     box-sizing:border-box;
 }
 
-/* =========================
-   タイトル
-========================= */
+
 
 .page-title{
     background:#eeeeee;
@@ -50,17 +44,12 @@ body{
     margin-bottom:20px;
 }
 
-/* =========================
-   フォーム
-========================= */
+
 
 .subject-form{
     width:100%;
 }
 
-/* =========================
-   入力グループ
-========================= */
 
 .form-group{
     display:flex;
@@ -68,14 +57,14 @@ body{
     margin-bottom:20px;
 }
 
-/* ラベル */
+
 
 .form-group label{
     font-size:14px;
     margin-bottom:8px;
 }
 
-/* input */
+
 
 .form-group input{
     height:40px;
@@ -85,8 +74,6 @@ body{
     font-size:14px;
     box-sizing:border-box;
 }
-
-/* ボタン */
 
 .submit-btn{
     padding:10px 20px;
@@ -98,13 +85,12 @@ body{
     cursor:pointer;
 }
 
-/* hover */
 
 .submit-btn:hover{
     opacity:0.8;
 }
 
-/* エラー */
+
 
 .error{
     color:red;
@@ -112,7 +98,6 @@ body{
     margin-top:5px;
 }
 
-/* 戻る */
 
 .back-link{
     display:inline-block;
@@ -128,29 +113,25 @@ body{
 
 <body>
 
-<!-- ヘッダー -->
 <jsp:include page="header.jsp" />
 
-<!-- 全体 -->
 <div class="container">
 
-    <!-- サイドバー -->
     <jsp:include page="sidebar.jsp" />
 
-    <!-- メイン -->
     <div class="main">
 
-        <!-- タイトル -->
+       
         <div class="page-title">
             科目情報登録
         </div>
 
-        <!-- フォーム -->
+       
         <form action="SubjectCreateExecute.action"
               method="post"
               class="subject-form">
 
-            <!-- 科目コード -->
+           
             <div class="form-group">
 
                 <label>
@@ -168,7 +149,6 @@ body{
 
             </div>
 
-            <!-- 科目名 -->
             <div class="form-group">
 
                 <label>
@@ -186,7 +166,7 @@ body{
 
             </div>
 
-            <!-- ボタン -->
+            
             <button type="submit"
                     class="submit-btn">
 
@@ -196,7 +176,7 @@ body{
 
         </form>
 
-        <!-- 戻る -->
+      
         <a href="SubjectList.action"
            class="back-link">
 

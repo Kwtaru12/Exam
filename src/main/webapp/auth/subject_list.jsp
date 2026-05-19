@@ -19,18 +19,14 @@ body{
     background:#f5f5f5;
 }
 
-/* =========================
-   全体
-========================= */
+
 
 .container{
     display:flex;
     min-height:calc(100vh - 80px);
 }
 
-/* =========================
-   メイン
-========================= */
+
 
 .main{
     flex:1;
@@ -38,9 +34,7 @@ body{
     box-sizing:border-box;
 }
 
-/* =========================
-   タイトル
-========================= */
+
 
 .page-title{
     background:#eeeeee;
@@ -50,18 +44,14 @@ body{
     margin-bottom:15px;
 }
 
-/* =========================
-   上部
-========================= */
+
 
 .top-area{
     text-align:right;
     margin-bottom:10px;
 }
 
-/* =========================
-   新規登録リンク
-========================= */
+
 
 .create-link{
     color:#3366ff;
@@ -69,18 +59,14 @@ body{
     font-size:13px;
 }
 
-/* =========================
-   件数
-========================= */
+
 
 .result-count{
     margin-bottom:8px;
     font-size:13px;
 }
 
-/* =========================
-   テーブル
-========================= */
+
 
 .subject-table{
     width:100%;
@@ -88,7 +74,6 @@ body{
     background:white;
 }
 
-/* ヘッダー */
 
 .subject-table th{
     background:#eeeeee;
@@ -98,7 +83,7 @@ body{
     font-size:14px;
 }
 
-/* データ */
+
 
 .subject-table td{
     padding:10px;
@@ -107,8 +92,6 @@ body{
     font-size:14px;
 }
 
-/* リンク */
-
 .subject-table a{
     color:#3366ff;
     text-decoration:underline;
@@ -116,7 +99,7 @@ body{
     font-size:13px;
 }
 
-/* データなし */
+
 
 .no-data{
     margin-top:15px;
@@ -129,24 +112,19 @@ body{
 
 <body>
 
-<!-- ヘッダー -->
+
 <jsp:include page="header.jsp" />
 
-<!-- 全体 -->
 <div class="container">
 
-    <!-- サイドバー -->
     <jsp:include page="sidebar.jsp" />
 
-    <!-- メイン -->
     <div class="main">
 
-        <!-- タイトル -->
         <div class="page-title">
             科目管理
         </div>
 
-        <!-- 新規登録 -->
         <div class="top-area">
 
             <a href="SubjectCreate.action"
@@ -162,7 +140,6 @@ body{
 
             <c:when test="${subjects != null && subjects.size() > 0}">
 
-                <!-- 件数 -->
                 <div class="result-count">
 
                     検索結果：
@@ -170,7 +147,6 @@ body{
 
                 </div>
 
-                <!-- テーブル -->
                 <table class="subject-table">
 
                     <tr>

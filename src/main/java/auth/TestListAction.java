@@ -23,9 +23,7 @@ public class TestListAction extends Action {
 
         request.setCharacterEncoding("UTF-8");
 
-        // =========================
-        // 入学年度・クラス一覧取得
-        // =========================
+       
         StudentDAO studentDao = new StudentDAO();
 
         List<Student> studentList =
@@ -58,9 +56,7 @@ public class TestListAction extends Action {
                 classNumSet
         );
 
-        // =========================
-        // 科目一覧
-        // =========================
+      
         SubjectDAO subjectDao =
                 new SubjectDAO();
 
@@ -69,9 +65,7 @@ public class TestListAction extends Action {
                 subjectDao.findAll()
         );
 
-        // =========================
-        // パラメータ取得
-        // =========================
+        
         String entYearStr =
                 request.getParameter("ent_year");
 
@@ -84,9 +78,7 @@ public class TestListAction extends Action {
         String studentNo =
                 request.getParameter("student_no");
 
-        // =========================
-        // 初期表示
-        // =========================
+        
         if (entYearStr == null
                 && studentNo == null) {
 
@@ -101,19 +93,16 @@ public class TestListAction extends Action {
 
         List<Test> list = null;
 
-        // =========================
-        // 学生番号検索
-        // =========================
+     
         if (studentNo != null
                 && !studentNo.trim().isEmpty()) {
 
             list =
                 dao.filterStudent(studentNo);
 
-            // =========================
-            // データなし
-            // =========================
-            if (list == null || list.isEmpty()) {
+            
+            
+           if (list == null || list.isEmpty()) {
 
                 request.setAttribute(
                         "error",
@@ -131,9 +120,6 @@ public class TestListAction extends Action {
                     studentNo
             );
 
-            // =========================
-            // 学生検索画面へ
-            // =========================
             request.getRequestDispatcher(
                     "test_list_student.jsp")
                     .forward(request, response);
@@ -141,9 +127,7 @@ public class TestListAction extends Action {
             return;
         }
 
-        // =========================
-        // 条件検索
-        // =========================
+
         if (isEmpty(entYearStr)
                 || isEmpty(classNum)
                 || isEmpty(subjectCd)) {
@@ -181,18 +165,13 @@ public class TestListAction extends Action {
             return;
         }
 
-        // =========================
-        // 科目検索
-        // =========================
+
         list = dao.filter(
                 entYear,
                 classNum,
                 subjectCd
         );
 
-        // =========================
-        // 検索条件保持
-        // =========================
         request.setAttribute(
                 "ent_year",
                 entYear
@@ -208,17 +187,13 @@ public class TestListAction extends Action {
                 subjectCd
         );
 
-        // =========================
-        // 科目名取得
-        // =========================
+
         request.setAttribute(
                 "subject_name",
                 subjectDao.get(subjectCd).getName()
         );
 
-        // =========================
-        // データなし
-        // =========================
+
         if (list == null || list.isEmpty()) {
 
             request.setAttribute(
@@ -227,25 +202,17 @@ public class TestListAction extends Action {
             );
         }
 
-        // =========================
-        // JSPへ渡す
-        // =========================
         request.setAttribute(
                 "testList",
                 list
         );
 
-        // =========================
-        // 科目検索画面へ
-        // =========================
         request.getRequestDispatcher(
                 "test_list_subject.jsp")
                 .forward(request, response);
     }
 
-    // =========================
-    // 空チェック
-    // =========================
+
     private boolean isEmpty(String str) {
 
         return str == null

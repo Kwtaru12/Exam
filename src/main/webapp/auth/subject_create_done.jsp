@@ -20,9 +20,7 @@
 
 <style>
 
-/* =========================
-   body
-========================= */
+
 body{
 
     margin:0;
@@ -32,9 +30,7 @@ body{
     background:#f5f5f5;
 }
 
-/* =========================
-   全体
-========================= */
+
 .container{
 
     display:flex;
@@ -42,9 +38,7 @@ body{
     min-height:calc(100vh - 80px);
 }
 
-/* =========================
-   サイドバー
-========================= */
+
 .sidebar{
 
     width:220px;
@@ -60,9 +54,7 @@ body{
     background:white;
 }
 
-/* =========================
-   メイン
-========================= */
+
 .main{
 
     flex:1;
@@ -70,9 +62,7 @@ body{
     padding:20px 30px;
 }
 
-/* =========================
-   タイトル
-========================= */
+
 .page-title{
 
     background:#eeeeee;
@@ -86,9 +76,7 @@ body{
     margin-bottom:15px;
 }
 
-/* =========================
-   完了メッセージ
-========================= */
+
 .complete-message{
 
     background:#8fc3ab;
@@ -102,9 +90,6 @@ body{
     margin-bottom:80px;
 }
 
-/* =========================
-   リンク
-========================= */
 .link-area{
 
     margin-top:30px;
@@ -121,9 +106,7 @@ body{
     font-size:15px;
 }
 
-/* =========================
-   フッター
-========================= */
+
 .footer{
 
     width:800px;
@@ -147,33 +130,33 @@ body{
 
 <body>
 
-<!-- ヘッダー -->
+
 <jsp:include page="header.jsp" />
 
-<!-- 全体 -->
+
 <div class="container">
 
-    <!-- サイドバー -->
+    
     <jsp:include page="sidebar.jsp" />
 
-    <!-- メイン -->
+    
     <div class="main">
 
-        <!-- タイトル -->
+        
         <div class="page-title">
 
             科目情報登録
 
         </div>
 
-        <!-- メッセージ -->
+        
         <div class="complete-message">
 
             登録が完了しました
 
         </div>
 
-        <!-- リンク -->
+
         <div class="link-area">
 
             <a href="SubjectCreate.action">
@@ -194,7 +177,7 @@ body{
 
 </div>
 
-<!-- フッター -->
+
 <div class="footer">
 
     © 2023 TIC

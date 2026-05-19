@@ -9,7 +9,7 @@
 <meta charset="UTF-8">
 
 <title>成績一覧（科目）</title>
-
+<!-- css -->
 <style>
 
 body{
@@ -18,34 +18,34 @@ body{
     background:#f5f5f5;
 }
 
-/* メイン */
+
 .main{
     flex:1;
     padding:20px 40px;
     box-sizing:border-box;
 }
 
-/* タイトル */
+
 .page-title{
     font-size:32px;
     font-weight:bold;
     margin-bottom:20px;
 }
 
-/* 科目情報 */
+
 .subject-info{
     margin-bottom:15px;
     font-size:16px;
 }
 
-/* テーブル */
+
 .score-table{
     width:100%;
     border-collapse:collapse;
     background:white;
 }
 
-/* セル */
+
 .score-table th,
 .score-table td{
     border-bottom:1px solid #dddddd;
@@ -53,17 +53,16 @@ body{
     text-align:left;
 }
 
-/* 見出し */
+
 .score-table th{
     background:#eeeeee;
 }
 
-/* エラー */
 .error{
     color:red;
     margin-bottom:15px;
 }
-/* 検索エリア */
+
 .search-area{
     background:white;
     border:1px solid #dddddd;
@@ -71,7 +70,7 @@ body{
     margin-bottom:20px;
 }
 
-/* 横並び */
+
 .form-row{
     display:flex;
     align-items:center;
@@ -85,26 +84,26 @@ body{
     font-size:14px;
 }
 
-/* 入力エリア */
+
 .search-box{
     display:flex;
     align-items:flex-end;
     gap:15px;
 }
 
-/* フォーム */
+
 .form-group{
     display:flex;
     flex-direction:column;
 }
 
-/* ラベル */
+
 .form-group label{
     font-size:13px;
     margin-bottom:5px;
 }
 
-/* セレクト */
+
 select{
     width:140px;
     height:35px;
@@ -113,12 +112,11 @@ select{
     padding-left:5px;
 }
 
-/* 科目 */
 .subject-select{
     width:190px;
 }
 
-/* テキスト */
+
 input[type="text"]{
     width:180px;
     height:35px;
@@ -127,7 +125,6 @@ input[type="text"]{
     padding-left:10px;
 }
 
-/* ボタン */
 .search-btn{
     height:35px;
     padding:0 18px;
@@ -137,12 +134,12 @@ input[type="text"]{
     border-radius:4px;
     cursor:pointer;
 }
-/* 全体 */
+
 .container{
     display:flex;
 }
 
-/* 線 */
+
 .line{
     border-top:1px solid #dddddd;
     margin:15px 0;
@@ -154,26 +151,22 @@ input[type="text"]{
 <body>
 
 
-<!-- ヘッダー -->
 <jsp:include page="header.jsp" />
 
-<!-- 全体 -->
 <div class="container">
 
-    <!-- サイドバー -->
+    
     <jsp:include page="sidebar.jsp" />
 
-    <!-- メイン -->
     <div class="main">
 
-    <!-- タイトル -->
     <div class="page-title">
         成績一覧（科目）
     </div>
-    <!-- 検索エリア -->
+    
     <div class="search-area">
 
-        <!-- 科目検索 -->
+      
         <form action="TestList.action"
               method="post">
 
@@ -185,7 +178,6 @@ input[type="text"]{
 
                 <div class="search-box">
 
-                    <!-- 入学年度 -->
                     <div class="form-group">
 
                         <label>
@@ -216,7 +208,7 @@ input[type="text"]{
 
                     </div>
 
-                    <!-- クラス -->
+                    
                     <div class="form-group">
 
                         <label>
@@ -247,7 +239,7 @@ input[type="text"]{
 
                     </div>
 
-                    <!-- 科目 -->
+                   
                     <div class="form-group">
 
                         <label>
@@ -289,10 +281,10 @@ input[type="text"]{
 
         </form>
 
-        <!-- 線 -->
+      
         <div class="line"></div>
 
-        <!-- 学生検索 -->
+      
         <form action="TestList.action"
               method="post">
 
@@ -332,12 +324,11 @@ input[type="text"]{
         </form>
 
     </div>
-    <!-- エラー -->
+  
     <div class="error">
         ${error}
     </div>
 
-    <!-- 科目情報 -->
     <div class="subject-info">
 
         科目：
@@ -345,7 +336,7 @@ input[type="text"]{
 
     </div>
 
-<!-- 一覧 -->
+
 <c:if test="${not empty testList}">
 
 <table class="score-table">
@@ -366,7 +357,6 @@ input[type="text"]{
 
     </tr>
 
-    <!-- 同じ学生を重複表示しない -->
     <c:set var="beforeNo" value="" />
 
     <c:forEach var="t"
@@ -376,27 +366,22 @@ input[type="text"]{
 
             <tr>
 
-                <!-- 入学年度 -->
                 <td>
                     ${t.student.entYear}
                 </td>
 
-                <!-- クラス -->
                 <td>
                     ${t.classNum}
                 </td>
 
-                <!-- 学生番号 -->
                 <td>
                     ${t.student.no}
                 </td>
 
-                <!-- 氏名 -->
                 <td>
                     ${t.student.name}
                 </td>
 
-                <!-- 1回 -->
                 <td>
 
                     <c:set var="point1" value="-" />
@@ -417,7 +402,6 @@ input[type="text"]{
 
                 </td>
 
-                <!-- 2回 -->
                 <td>
 
                     <c:set var="point2" value="-" />
@@ -442,7 +426,7 @@ input[type="text"]{
 
         </c:if>
 
-        <!-- 学生番号保存 -->
+        
         <c:set var="beforeNo"
                value="${t.student.no}" />
 

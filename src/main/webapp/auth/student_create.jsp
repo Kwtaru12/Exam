@@ -15,9 +15,7 @@ body{
     background:#f5f5f5;
 }
 
-/* =========================
-   全体
-========================= */
+
 .container{
 
     display:flex;
@@ -25,9 +23,7 @@ body{
     min-height:calc(100vh - 80px);
 }
 
-/* =========================
-   メイン
-========================= */
+
 .main{
 
     flex:1;
@@ -37,7 +33,6 @@ body{
     box-sizing:border-box;
 }
 
-/* タイトル */
 .page-title{
 
     background:#eeeeee;
@@ -51,13 +46,11 @@ body{
     margin-bottom:30px;
 }
 
-/* フォーム */
 .student-form{
 
     width:100%;
 }
 
-/* グループ */
 .form-group{
 
     display:flex;
@@ -67,7 +60,6 @@ body{
     margin-bottom:20px;
 }
 
-/* ラベル */
 .form-group label{
 
     font-size:16px;
@@ -75,7 +67,6 @@ body{
     margin-bottom:8px;
 }
 
-/* input */
 .form-group input{
 
     height:45px;
@@ -90,8 +81,6 @@ body{
 
     box-sizing:border-box;
 }
-
-/* select */
 .form-group select{
 
     height:45px;
@@ -107,7 +96,7 @@ body{
     background:white;
 }
 
-/* ボタン */
+
 .submit-btn{
 
     padding:10px 20px;
@@ -125,13 +114,13 @@ body{
     cursor:pointer;
 }
 
-/* hover */
+
 .submit-btn:hover{
 
     opacity:0.8;
 }
 
-/* エラー */
+
 .error{
 
     color:red;
@@ -141,7 +130,7 @@ body{
     margin-top:5px;
 }
 
-/* 戻る */
+
 .back-link{
 
     display:inline-block;

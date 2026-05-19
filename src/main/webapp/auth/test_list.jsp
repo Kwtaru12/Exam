@@ -11,38 +11,29 @@
 <title>
     成績参照
 </title>
-
+<!-- css -->
 <style>
 
-/* =========================
-   body
-========================= */
 body{
     margin:0;
     font-family:sans-serif;
     background:#f5f5f5;
 }
 
-/* =========================
-   全体
-========================= */
+
 .container{
     display:flex;
     min-height:calc(100vh - 80px);
 }
 
-/* =========================
-   メイン
-========================= */
+
 .main{
     flex:1;
     padding:30px;
     box-sizing:border-box;
 }
 
-/* =========================
-   タイトル
-========================= */
+
 .section-title{
     background:#eeeeee;
     padding:15px 20px;
@@ -51,9 +42,7 @@ body{
     margin-bottom:20px;
 }
 
-/* =========================
-   検索エリア
-========================= */
+
 .search-area{
     background:white;
     border:1px solid #ddd;
@@ -61,9 +50,7 @@ body{
     padding:20px;
 }
 
-/* =========================
-   行
-========================= */
+
 .form-row{
     display:flex;
     align-items:flex-end;
@@ -72,9 +59,7 @@ body{
     margin-bottom:20px;
 }
 
-/* =========================
-   検索ボックス
-========================= */
+
 .search-box{
     display:flex;
     align-items:flex-end;
@@ -82,17 +67,13 @@ body{
     flex-wrap:wrap;
 }
 
-/* =========================
-   線
-========================= */
+
 .line{
     border-top:1px solid #ddd;
     margin:20px 0;
 }
 
-/* =========================
-   左タイトル
-========================= */
+
 .left-title{
     width:90px;
     font-size:14px;
@@ -100,22 +81,18 @@ body{
     padding-bottom:10px;
 }
 
-/* =========================
-   フォームグループ
-========================= */
+
 .form-group{
     display:flex;
     flex-direction:column;
 }
 
-/* ラベル */
 .form-group label{
     font-size:13px;
     margin-bottom:6px;
     color:#444;
 }
 
-/* select */
 .form-group select{
     width:180px;
     height:38px;
@@ -125,7 +102,6 @@ body{
     background:white;
 }
 
-/* text */
 .form-group input[type="text"]{
     width:180px;
     height:38px;
@@ -135,9 +111,7 @@ body{
     box-sizing:border-box;
 }
 
-/* =========================
-   ボタン
-========================= */
+
 .search-btn{
     height:38px;
     padding:0 20px;
@@ -152,9 +126,7 @@ body{
     opacity:0.8;
 }
 
-/* =========================
-   説明
-========================= */
+
 .info{
     margin-top:15px;
     color:#4fc3ff;
@@ -169,9 +141,7 @@ body{
     margin-top:15px;
 }
 
-/* =========================
-   テーブル
-========================= */
+
 .score-table{
     width:100%;
     border-collapse:collapse;
@@ -179,7 +149,6 @@ body{
     background:white;
 }
 
-/* th */
 .score-table th{
     background:#eeeeee;
     border:1px solid #ccc;
@@ -187,7 +156,6 @@ body{
     text-align:center;
 }
 
-/* td */
 .score-table td{
     border:1px solid #ddd;
     padding:10px;
@@ -214,7 +182,7 @@ body{
 
         <div class="search-area">
 
-            <!-- 科目検索 -->
+
             <form action="TestList.action"
                   method="post">
 
@@ -226,7 +194,6 @@ body{
 
                     <div class="search-box">
 
-                        <!-- 入学年度 -->
                         <div class="form-group">
 
                             <label>
@@ -257,7 +224,7 @@ body{
 
                         </div>
 
-                        <!-- クラス -->
+                        
                         <div class="form-group">
 
                             <label>
@@ -283,7 +250,7 @@ body{
                             </select>
                         </div>
                         
-                        <!-- 科目 -->
+                    
                         <div class="form-group">
                             <label>
                                 科目
@@ -312,7 +279,7 @@ body{
             
             <div class="line"></div>
 
-            <!-- 学生検索 -->
+      
             <form action="TestList.action"
                   method="post">
                 <input type="hidden"

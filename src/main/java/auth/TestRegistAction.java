@@ -20,9 +20,7 @@ public class TestRegistAction extends Action {
 
         request.setCharacterEncoding("UTF-8");
 
-        // =========================
-        // 科目一覧取得
-        // =========================
+       
         SubjectDAO subjectDAO = new SubjectDAO();
         List<Subject> subjectList =
                 subjectDAO.findAll();
@@ -31,9 +29,7 @@ public class TestRegistAction extends Action {
                 subjectList
         );
 
-        // =========================
-        // パラメータ取得
-        // =========================
+     
         String entYearStr =
                 request.getParameter("ent_year");
         String classNum =
@@ -42,9 +38,7 @@ public class TestRegistAction extends Action {
                 request.getParameter("subject_cd");
         String noStr =
                 request.getParameter("no");
-        // =========================
-        // 初期表示
-        // =========================
+
         if (noStr == null) {
 
             request.getRequestDispatcher(
@@ -54,9 +48,7 @@ public class TestRegistAction extends Action {
             return;
         }
 
-        // =========================
-        // 未入力チェック
-        // =========================
+
         if (isEmpty(entYearStr)
                 || isEmpty(classNum)
                 || isEmpty(subjectCd)
@@ -99,9 +91,7 @@ public class TestRegistAction extends Action {
             return;
         }
 
-        // =========================
-        // 学生一覧取得
-        // =========================
+
         TestDAO dao = new TestDAO();
 
         List<Test> list =
@@ -112,9 +102,7 @@ public class TestRegistAction extends Action {
                         no
                 );
 
-        // =========================
-        // データなし
-        // =========================
+
         if (list == null || list.isEmpty()) {
 
             request.setAttribute(
@@ -129,9 +117,7 @@ public class TestRegistAction extends Action {
             return;
         }
 
-        // =========================
-        // 画面表示用
-        // =========================
+
         request.setAttribute(
                 "searched",
                 true
@@ -167,7 +153,7 @@ public class TestRegistAction extends Action {
                 .forward(request, response);
     }
 
-    // 空チェック
+
     private boolean isEmpty(String str) {
 
         return str == null

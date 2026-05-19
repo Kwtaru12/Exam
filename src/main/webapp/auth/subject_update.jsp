@@ -19,9 +19,6 @@
 
 <style>
 
-/* =========================
-   body
-========================= */
 body{
 
     margin:0;
@@ -31,9 +28,7 @@ body{
     background:#f5f5f5;
 }
 
-/* =========================
-   全体
-========================= */
+
 .container{
 
     display:flex;
@@ -41,9 +36,7 @@ body{
     min-height:calc(100vh - 80px);
 }
 
-/* =========================
-   メイン
-========================= */
+
 .main{
 
     flex:1;
@@ -53,9 +46,7 @@ body{
     box-sizing:border-box;
 }
 
-/* =========================
-   タイトル
-========================= */
+
 .page-title{
 
     background:#eeeeee;
@@ -69,9 +60,7 @@ body{
     margin-bottom:30px;
 }
 
-/* =========================
-   フォーム
-========================= */
+
 .subject-form{
 
     width:100%;
@@ -79,7 +68,7 @@ body{
     max-width:700px;
 }
 
-/* グループ */
+
 .form-group{
 
     display:flex;
@@ -89,7 +78,7 @@ body{
     margin-bottom:20px;
 }
 
-/* ラベル */
+
 .form-group label{
 
     font-size:15px;
@@ -97,7 +86,6 @@ body{
     margin-bottom:8px;
 }
 
-/* input */
 .form-group input{
 
     height:45px;
@@ -113,13 +101,11 @@ body{
     box-sizing:border-box;
 }
 
-/* readonly */
 .readonly-input{
 
     background:#f0f0f0;
 }
 
-/* ボタン */
 .submit-btn{
 
     padding:10px 25px;
@@ -137,13 +123,13 @@ body{
     cursor:pointer;
 }
 
-/* hover */
+
 .submit-btn:hover{
 
     opacity:0.8;
 }
 
-/* 戻る */
+
 .back-link{
 
     display:inline-block;
@@ -161,31 +147,30 @@ body{
 
 <body>
 
-<!-- ヘッダー -->
+
 <jsp:include page="header.jsp" />
 
-<!-- 全体 -->
+
 <div class="container">
 
-    <!-- サイドバー -->
+   
     <jsp:include page="sidebar.jsp" />
 
-    <!-- メイン -->
+
     <div class="main">
 
-        <!-- タイトル -->
+
         <div class="page-title">
 
             科目情報変更
 
         </div>
 
-        <!-- フォーム -->
+       
         <form action="SubjectUpdateExecute.action"
               method="post"
               class="subject-form">
 
-            <!-- 科目コード -->
             <div class="form-group">
 
                 <label>
@@ -200,7 +185,6 @@ body{
 
             </div>
 
-            <!-- 科目名 -->
             <div class="form-group">
 
                 <label>
@@ -215,7 +199,6 @@ body{
 
             </div>
 
-            <!-- 学校コード -->
             <div class="form-group">
 
                 <label>
@@ -230,7 +213,6 @@ body{
 
             </div>
 
-            <!-- ボタン -->
             <div>
 
                 <button type="submit"
@@ -244,7 +226,6 @@ body{
 
         </form>
 
-        <!-- 戻る -->
         <a href="SubjectList.action"
            class="back-link">
 

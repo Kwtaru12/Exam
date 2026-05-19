@@ -3,9 +3,7 @@
 
 <style>
 
-/* =========================
-   ヘッダー
-========================= */
+
 .header{
 
     height:80px;
@@ -25,7 +23,7 @@
     box-sizing:border-box;
 }
 
-/* タイトル */
+
 .header-title{
 
     font-size:28px;
@@ -33,13 +31,13 @@
     font-weight:bold;
 }
 
-/* 右側 */
+
 .user-area{
 
     font-size:14px;
 }
 
-/* ログアウト */
+
 .user-area a{
 
     margin-left:10px;

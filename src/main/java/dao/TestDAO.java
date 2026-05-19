@@ -12,9 +12,6 @@ import bean.Test;
 
 public class TestDAO extends DAO {
 
-    // =========================
-    // 登録
-    // =========================
     public boolean save(Test test) throws Exception {
 
         Connection con = getConnection();
@@ -40,9 +37,7 @@ public class TestDAO extends DAO {
         return count > 0;
     }
 
-    // =========================
-    // 更新
-    // =========================
+
     public boolean update(Test test) throws Exception {
 
         Connection con = getConnection();
@@ -71,9 +66,6 @@ public class TestDAO extends DAO {
         return count > 0;
     }
 
-    // =========================
-    // 条件検索（回数なし）
-    // =========================
     public List<Test> filter(
             int entYear,
             String classNum,
@@ -171,9 +163,7 @@ public class TestDAO extends DAO {
         return list;
     }
 
-    // =========================
-    // 条件検索（回数あり）
-    // =========================
+
     public List<Test> filter(
             int entYear,
             String classNum,
@@ -274,9 +264,7 @@ public class TestDAO extends DAO {
         return list;
     }
 
-    // =========================
-    // 学生別検索
-    // =========================
+
     public List<Test> filterStudent(
             String studentNo
     ) throws Exception {

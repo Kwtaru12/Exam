@@ -26,15 +26,13 @@ public class TestRegistExecuteAction extends Action {
         String[] points =request.getParameterValues("point");
         TestDAO dao = new TestDAO();
         boolean hasError = false;
-        // =========================
-        // 登録処理
-        // =========================
+
         for (int i = 0; i < studentNos.length; i++) {
 
             String studentNo = studentNos[i];
             String pointStr = points[i];
 
-            // 空欄は保存しない
+
             if (pointStr == null
                     || pointStr.trim().isEmpty()) {
 
@@ -53,16 +51,14 @@ public class TestRegistExecuteAction extends Action {
                 continue;
             }
 
-            // 0～100
+            
             if (point < 0 || point > 100) {
 
                 hasError = true;
                 continue;
             }
 
-            // =========================
-            // Bean作成
-            // =========================
+          
 
             Student student = new Student();
             student.setNo(studentNo);
@@ -70,10 +66,10 @@ public class TestRegistExecuteAction extends Action {
             Subject subject = new Subject();
             subject.setCd(subjectCd);
 
-            // 学校
+            
             School school = new School();
 
-            // DBに存在する学校コード
+            
             school.setCd("oom");
 
             Test test = new Test();
@@ -85,15 +81,11 @@ public class TestRegistExecuteAction extends Action {
             test.setNo(no);
             test.setPoint(point);
 
-            // =========================
-            // 保存
-            // =========================
+       
             dao.save(test);
         }
 
-        // =========================
-        // エラー
-        // =========================
+    
         if (hasError) {
 
             request.setAttribute(
@@ -108,9 +100,7 @@ public class TestRegistExecuteAction extends Action {
             return;
         }
 
-        // =========================
-        // 完了画面
-        // =========================
+
         request.getRequestDispatcher(
                 "test_regist_done.jsp")
                 .forward(request, response);

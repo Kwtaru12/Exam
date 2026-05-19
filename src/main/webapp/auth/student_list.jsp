@@ -13,18 +13,14 @@ body{
     font-family:sans-serif;
     background:#f5f5f5;
 }
-/* =========================
-   全体レイアウト
-========================= */
+
 .container{
 
     display:flex;
 
     min-height:calc(100vh - 80px);
 }
-/* =========================
-   メイン
-========================= */
+
 .main{
 
     flex:1;
@@ -33,10 +29,7 @@ body{
 
     box-sizing:border-box;
 }
-/* =========================
-   学生管理画面
-========================= */
-/* タイトル */
+
 .page-title{
 
     background:#eeeeee;
@@ -49,7 +42,7 @@ body{
 
     margin-bottom:20px;
 }
-/* 検索ボックス */
+
 .search-box{
 
     border:1px solid #ddd;
@@ -60,14 +53,13 @@ body{
 
     margin-bottom:15px;
 }
-/* 上部 */
+
 .search-top{
 
     text-align:right;
 
     margin-bottom:15px;
 }
-/* 新規登録 */
 .create-link{
 
     color:#0066ff;
@@ -77,7 +69,6 @@ body{
     font-size:14px;
 }
 
-/* フォーム */
 .search-form{
 
     display:flex;
@@ -88,8 +79,6 @@ body{
 
     flex-wrap:wrap;
 }
-
-/* グループ */
 .form-group{
 
     display:flex;
@@ -97,7 +86,6 @@ body{
     flex-direction:column;
 }
 
-/* ラベル */
 .form-group label{
 
     font-size:14px;
@@ -105,7 +93,6 @@ body{
     margin-bottom:5px;
 }
 
-/* select */
 .form-group select{
 
     width:220px;
@@ -119,7 +106,6 @@ body{
     padding:5px;
 }
 
-/* checkbox */
 .check-group{
 
     display:flex;
@@ -131,7 +117,6 @@ body{
     margin-bottom:10px;
 }
 
-/* ボタン */
 .search-btn{
 
     width:80px;
@@ -149,7 +134,6 @@ body{
     cursor:pointer;
 }
 
-/* 件数 */
 .result-count{
 
     margin-bottom:10px;
@@ -157,7 +141,6 @@ body{
     font-size:14px;
 }
 
-/* テーブル */
 .student-table{
 
     width:100%;
@@ -167,7 +150,6 @@ body{
     background:white;
 }
 
-/* ヘッダー */
 .student-table th{
 
     background:#eeeeee;
@@ -179,7 +161,6 @@ body{
     text-align:center;
 }
 
-/* td */
 .student-table td{
 
     padding:12px;
@@ -189,7 +170,6 @@ body{
     text-align:center;
 }
 
-/* リンク */
 .student-table a{
 
     color:#0066ff;
@@ -197,7 +177,6 @@ body{
     text-decoration:underline;
 }
 
-/* データなし */
 .no-data{
 
     margin-top:10px;

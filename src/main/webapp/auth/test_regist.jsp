@@ -8,84 +8,69 @@
 <title>
     成績管理
 </title>
+<!-- css -->
 <style>
-/* =========================
-   body
-========================= */
+
 body{
 
     margin:0;
-
+    
     font-family:sans-serif;
-
+    
     background:#f5f5f5;
 }
 
-/* =========================
-   全体
-========================= */
 .container{
-
+    
     display:flex;
-
+    
     min-height:calc(100vh - 80px);
 }
 
-/* =========================
-   メイン
-========================= */
 .main{
 
     flex:1;
-
+    
     padding:30px;
-
+    
     box-sizing:border-box;
 }
 
-/* =========================
-   タイトル
-========================= */
 .section-title{
-
+    
     background:#eeeeee;
-
+    
     padding:15px 20px;
-
+    
     font-size:32px;
-
+    
     font-weight:bold;
-
+    
     margin-bottom:20px;
 }
 
-/* =========================
-   検索ボックス
-========================= */
 .search-box{
-
+    
     display:flex;
-
+    
     align-items:flex-end;
-
+    
     gap:15px;
-
+    
     flex-wrap:wrap;
-
+    
     border:1px solid #ddd;
-
+    
     background:white;
-
+    
     padding:20px;
-
+    
     border-radius:5px;
-
+    
     margin-bottom:20px;
 }
 
-/* =========================
-   フォームグループ
-========================= */
+
 .form-group{
 
     display:flex;
@@ -93,7 +78,7 @@ body{
     flex-direction:column;
 }
 
-/* ラベル */
+
 .form-group label{
 
     font-size:14px;
@@ -101,7 +86,7 @@ body{
     margin-bottom:8px;
 }
 
-/* select */
+
 .form-group select{
 
     width:190px;
@@ -117,9 +102,7 @@ body{
     font-size:14px;
 }
 
-/* =========================
-   検索ボタン
-========================= */
+
 .search-btn{
 
     height:40px;
@@ -137,15 +120,13 @@ body{
     cursor:pointer;
 }
 
-/* hover */
+
 .search-btn:hover{
 
     opacity:0.8;
 }
 
-/* =========================
-   エラー
-========================= */
+
 .error{
 
     color:red;
@@ -155,9 +136,7 @@ body{
     font-size:14px;
 }
 
-/* =========================
-   テーブル
-========================= */
+
 .score-table{
 
     width:100%;
@@ -169,7 +148,7 @@ body{
     margin-bottom:20px;
 }
 
-/* th */
+
 .score-table th{
 
     background:#eeeeee;
@@ -181,7 +160,6 @@ body{
     text-align:center;
 }
 
-/* td */
 .score-table td{
 
     padding:12px;
@@ -191,7 +169,7 @@ body{
     text-align:center;
 }
 
-/* 点数input */
+
 .score-input{
 
     width:80px;
@@ -205,9 +183,7 @@ body{
     text-align:center;
 }
 
-/* =========================
-   登録ボタン
-========================= */
+
 .register-btn{
 
     padding:10px 25px;
@@ -225,7 +201,6 @@ body{
     cursor:pointer;
 }
 
-/* hover */
 .register-btn:hover{
 
     opacity:0.8;

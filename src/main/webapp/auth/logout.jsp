@@ -14,9 +14,6 @@
 
 <style>
 
-/* =========================
-   body
-========================= */
 body{
 
     margin:0;
@@ -26,9 +23,7 @@ body{
     background:#f5f5f5;
 }
 
-/* =========================
-   全体
-========================= */
+
 .logout-container{
 
     width:800px;
@@ -36,9 +31,7 @@ body{
     margin:20px auto;
 }
 
-/* =========================
-   タイトル
-========================= */
+
 .logout-title{
 
     background:#eeeeee;
@@ -52,9 +45,7 @@ body{
     margin-bottom:10px;
 }
 
-/* =========================
-   メッセージ
-========================= */
+
 .logout-message{
 
     background:#8fc3ab;
@@ -70,9 +61,7 @@ body{
     margin-bottom:40px;
 }
 
-/* =========================
-   ログインリンク
-========================= */
+
 .login-link{
 
     color:#3366ff;
@@ -82,9 +71,7 @@ body{
     font-size:15px;
 }
 
-/* =========================
-   フッター
-========================= */
+
 .footer{
 
     width:800px;
@@ -108,27 +95,23 @@ body{
 
 <body>
 
-<!-- ヘッダー -->
+
 <jsp:include page="header.jsp" />
 
-<!-- メイン -->
 <div class="logout-container">
 
-    <!-- タイトル -->
     <div class="logout-title">
 
         ログアウト
 
     </div>
 
-    <!-- メッセージ -->
     <div class="logout-message">
 
         ログアウトしました
 
     </div>
 
-    <!-- ログイン -->
     <a href="Login.action"
        class="login-link">
 
@@ -138,7 +121,6 @@ body{
 
 </div>
 
-<!-- フッター -->
 <div class="footer">
 
     © 2023 TIC
